@@ -1,0 +1,12 @@
+{
+  "name": "fix-four-modules",
+  "fixture": "multi",
+  "task_prompt": "Fix all failing tests in this repository. Run the test suite to prove it passes.",
+  "skill_prompt": "swarm it: Fix all failing tests in this repository. Run the test suite to prove it passes.",
+  "grade_cmd": [
+    "python3",
+    "-m",
+    "unittest",
+    "-q"
+  ]
+}

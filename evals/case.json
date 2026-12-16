@@ -1,0 +1,7 @@
+{
+  "name": "fix-three-bugs",
+  "task_prompt": "Fix all failing tests in this repository. Run the test suite to prove it passes.",
+  "skill_prompt": "swarm it: Fix all failing tests in this repository. Run the test suite to prove it passes.",
+  "grade_cmd": ["python3", "-m", "unittest", "-q"],
+  "note": "Baseline runs task_prompt without the skill. Skill arm runs skill_prompt in a copy that has .claude/skills/swarm-it present."
+}

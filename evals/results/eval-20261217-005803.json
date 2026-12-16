@@ -1,0 +1,89 @@
+{
+  "timestamp": "2026-12-17T00:58:03",
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "runs": 1,
+  "harness": "opencode",
+  "summary": {
+    "baseline": {
+      "runs": 1,
+      "valid_runs": 1,
+      "tests_pass": "1/1",
+      "wall_s_avg": 27.52,
+      "wall_s_min": 27.52,
+      "agent_calls_avg": 0.0,
+      "tool_calls_avg": 6.0,
+      "tokens_in_avg": 64241.0,
+      "tokens_out_avg": 534.0,
+      "cost_usd_avg": 0.0,
+      "skill_invoked": 0
+    },
+    "skill": {
+      "runs": 1,
+      "valid_runs": 1,
+      "tests_pass": "1/1",
+      "wall_s_avg": 32.77,
+      "wall_s_min": 32.77,
+      "agent_calls_avg": 0.0,
+      "tool_calls_avg": 7.0,
+      "tokens_in_avg": 67829.0,
+      "tokens_out_avg": 924.0,
+      "cost_usd_avg": 0.0,
+      "skill_invoked": 1
+    }
+  },
+  "records": [
+    {
+      "arm": "baseline",
+      "harness": "opencode",
+      "wall_s": 27.52,
+      "exit_code": 0,
+      "timed_out": false,
+      "tests_pass": true,
+      "raw_tail": "",
+      "tool_calls": 6,
+      "agent_calls": 0,
+      "tools": {
+        "bash": 3,
+        "read": 2,
+        "edit": 1
+      },
+      "skill_invoked": false,
+      "tokens_in": 64241,
+      "tokens_out": 534,
+      "cache_read": 0,
+      "cost_usd": 0,
+      "num_turns": null,
+      "is_error": null,
+      "result_text": "",
+      "api_error": null,
+      "run": 1
+    },
+    {
+      "arm": "skill",
+      "harness": "opencode",
+      "wall_s": 32.77,
+      "exit_code": 0,
+      "timed_out": false,
+      "tests_pass": true,
+      "raw_tail": "",
+      "tool_calls": 7,
+      "agent_calls": 0,
+      "tools": {
+        "skill": 1,
+        "bash": 3,
+        "read": 2,
+        "edit": 1
+      },
+      "skill_invoked": true,
+      "tokens_in": 67829,
+      "tokens_out": 924,
+      "cache_read": 0,
+      "cost_usd": 0,
+      "num_turns": null,
+      "is_error": null,
+      "result_text": "",
+      "api_error": null,
+      "run": 1
+    }
+  ]
+}
