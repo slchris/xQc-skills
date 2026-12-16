@@ -1,0 +1,8 @@
+{
+  "name": "swarm-it",
+  "description": "Swarm-it: multi-agent research, build, and test orchestration skill for Claude Code and OpenCode.",
+  "version": "1.0.0",
+  "author": { "name": "swarm-it contributors" },
+  "license": "MIT",
+  "skills": ["./.claude/skills/swarm-it"]
+}
